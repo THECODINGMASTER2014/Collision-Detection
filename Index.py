@@ -53,7 +53,7 @@ while running:
      sprite1.move(x_change, y_change)
 
      if sprite1.rect.colliderect(sprite2.rect):
-         all_sprites.remove(sprite2)
+         sprite2.image.fill(pygame.Color('green'))
          won = True
 
     screen.blit(background_image, (0, 0))
